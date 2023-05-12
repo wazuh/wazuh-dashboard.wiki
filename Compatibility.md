@@ -1,6 +1,4 @@
 ## Compatibility matrix
-
-## Wazuh - OpenSearch version compatibility matrix
  
 | Wazuh | OpenSearch |
 | :---: | :--------: | 
