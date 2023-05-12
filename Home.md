@@ -3,7 +3,7 @@ Welcome to the wazuh-dashboard wiki!
 In this wiki, you can find useful resources for Wazuh Dashboard.
 
 * General
-  * [Check what it's compatible with]()
+  * [Check what it's compatible with](https://github.com/wazuh/wazuh-dashboard/wiki/Compatibility)
 
 
 
