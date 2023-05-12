@@ -1,9 +1,8 @@
-Welcome to the wazuh-dashboard wiki!
+Welcome to the Wazuh dashboard's wiki!
 
 In this wiki, you can find useful resources for Wazuh Dashboard.
 
-* General
-  * [Check what it's compatible with](https://github.com/wazuh/wazuh-dashboard/wiki/Compatibility)
+* [Compatibility matrix](https://github.com/wazuh/wazuh-dashboard/wiki/Compatibility)
 
 
 
