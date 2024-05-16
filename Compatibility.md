@@ -2,4 +2,4 @@ Wazuh dashboard is based on OpenSearch Dashboards. The following table lists the
  
 | Wazuh | OpenSearch |
 | :---: | :--------: | 
-| 4.9.0 |   2.11.1   |
+| 4.9.0 |   2.13.0   |
